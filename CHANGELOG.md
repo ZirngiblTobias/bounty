@@ -1,5 +1,14 @@
 # Änderungen
 
+## [2.1.1] – 2026-12-05
+
+### Behoben
+- Rundung bei Teilbelohnungen: 10,075 € wurden zu 10,07 € statt 10,08 € (betraf Beträge ab etwa 10 €, die genau auf einen halben Cent fallen). Die Summe pro Aktivität stimmte schon vorher
+- Service-Worker-Cache auf `v3` erhöht
+
+### Tests
+- Neue Tests für Rundung und deutsche Betragseingabe (`test/money.test.js`)
+
 ## [2.1.0] – 2026-12-05
 
 ### Geändert

@@ -120,6 +120,7 @@ Wichtig: Das frühere Standardpasswort `reward-admin` gibt es nicht mehr – ohn
 ```text
 ├── server.js              Webserver, JSON-API, SQLite (node:http + node:sqlite)
 ├── test/server.test.js    Tests für Server und API (node:test)
+├── test/money.test.js     Tests für Rundung und Betragseingabe
 ├── index.html             Oberfläche
 ├── app.js                 Logik, Rendering, Offline-Speicher, Sync
 ├── theme.js               Setzt das Farbschema vor dem ersten Zeichnen
@@ -138,14 +139,14 @@ Benötigt Node.js ≥ 22.13 – sonst nichts, kein `npm install`.
 
 ```bash
 DATABASE_PATH=./dev.db PORT=3000 ADMIN_PASSWORD=test npm start
-npm test    # 7 Tests: Speichern, Konflikte, Uhrzeit, CSRF, Reset, Basic Auth, Grenzen
+npm test    # 9 Tests: Speichern, Konflikte, Uhrzeit, CSRF, Reset, Basic Auth, Grenzen, Beträge
 ```
 
 Wie Datenmodell, Sync und API im Detail funktionieren, steht in [docs/CODE.md](docs/CODE.md).
 
 ## Entstehung
 
-Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Server oder Programm, alle Daten lokal. Softwarearchitektur, Code, Tests, Texte und Grafiken sind nach meinen Vorgaben mit KI entstanden (Claude Opus 5.6, Vibe Coding). Der Code ist automatisch getestet, aber nicht vollständig von einem Menschen geprüft.
+Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Server, alle Daten lokal. Softwarearchitektur, Code, Tests, Texte und Grafiken sind nach meinen Vorgaben mit KI entstanden (Claude Opus 5.6, Vibe Coding). Der Code ist automatisch getestet, aber nicht vollständig von einem Menschen geprüft.
 
 ## Lizenz
 

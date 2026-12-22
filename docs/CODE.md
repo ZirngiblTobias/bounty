@@ -123,7 +123,7 @@ Der Server prüft die Grundstruktur (`budget` als Zahl, `activities`, `wishes`, 
 npm test
 ```
 
-`test/server.test.js` startet den echten Server mit einer temporären Datenbank und prüft Speichern/Laden, die optimistische Sperre (`409`), kaputte Daten, das Body-Limit, die Uhrzeit-Kappung, CSRF, den Admin-Reset und Basic Auth.
+`test/server.test.js` startet den echten Server mit einer temporären Datenbank und prüft Speichern/Laden, die optimistische Sperre (`409`), kaputte Daten, das Body-Limit, die Uhrzeit-Kappung, CSRF, den Admin-Reset und Basic Auth. `test/money.test.js` prüft die Rundung auf Cent und das Lesen deutscher Beträge aus `app.js`.
 
 ## Frontend
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = "bounty-shell-v2"; // bei Änderungen an HTML/CSS/JS hochzählen
+const CACHE_NAME = "bounty-shell-v3"; // bei Änderungen an HTML/CSS/JS hochzählen
 const APP_SHELL = [
   "./",
   "./index.html",

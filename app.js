@@ -101,8 +101,13 @@ function createId() {
   return `reward-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
 }
 
+/**
+ * Auf Cent runden, kaufmännisch (vom Nullpunkt weg). 10,075 * 100 ergibt im Rechner
+ * 1007,4999…, darum ein winziger relativer Aufschlag – der wirkt bei jeder Betragshöhe.
+ */
 function roundMoney(value) {
-  return Math.round((Number(value) + Number.EPSILON) * 100) / 100;
+  const n = Number(value) || 0;
+  return (Math.sign(n) * Math.round(Math.abs(n) * 100 * (1 + Number.EPSILON * 4))) / 100 + 0;
 }
 
 function parseMoney(value) {
