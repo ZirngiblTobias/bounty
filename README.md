@@ -130,7 +130,8 @@ Wichtig: Das frühere Standardpasswort `reward-admin` gibt es nicht mehr – ohn
 ├── assets/                App-Icons (Quelle: docs/icon.svg)
 ├── scripts/backup.sh      Online-Backup der Datenbank
 ├── docs/CODE.md           Technische Dokumentation
-└── LICENSE                Public Domain (Unlicense)
+├── THIRD-PARTY-NOTICES.md Lizenzhinweise zu den Symbolen
+└── LICENSE                MIT-Lizenz
 ```
 
 ## Lokal entwickeln
@@ -150,4 +151,4 @@ Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Se
 
 ## Lizenz
 
-Public Domain – frei verwendbar, veränderbar und weitergebbar, auch kommerziell, ohne Bedingungen. Details in [LICENSE](LICENSE) ([The Unlicense](https://unlicense.org)).
+[MIT](LICENSE). Einige Symbole stammen von [Lucide](https://lucide.dev) (ISC), siehe [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
