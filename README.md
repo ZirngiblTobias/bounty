@@ -143,6 +143,10 @@ npm test    # 7 Tests: Speichern, Konflikte, Uhrzeit, CSRF, Reset, Basic Auth, G
 
 Wie Datenmodell, Sync und API im Detail funktionieren, steht in [docs/CODE.md](docs/CODE.md).
 
+## Entstehung
+
+Idee, Konzept und Funktionsumfang stammen von mir, ebenso der Rahmen: eigener Server oder Programm, alle Daten lokal. Softwarearchitektur, Code, Tests, Texte und Grafiken sind nach meinen Vorgaben mit KI entstanden (Claude Opus 5.6, Vibe Coding). Der Code ist automatisch getestet, aber nicht vollständig von einem Menschen geprüft.
+
 ## Lizenz
 
 Public Domain – frei verwendbar, veränderbar und weitergebbar, auch kommerziell, ohne Bedingungen. Details in [LICENSE](LICENSE) ([The Unlicense](https://unlicense.org)).
