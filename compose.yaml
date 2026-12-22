@@ -1,0 +1,24 @@
+services:
+  bounty:
+    build: .
+    image: bounty:local
+    container_name: bounty
+    restart: unless-stopped
+    init: true
+    ports:
+      - "${BIND_ADDRESS:-0.0.0.0}:${APP_PORT:-8080}:3000"
+    environment:
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:-}"
+      APP_USERNAME: "${APP_USERNAME:-}"
+      APP_PASSWORD: "${APP_PASSWORD:-}"
+    volumes:
+      - bounty-data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  bounty-data:
+    name: bounty-data

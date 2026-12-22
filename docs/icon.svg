@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a57bff"/>
+      <stop offset="1" stop-color="#3a1c8c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.25" cy="0.15" r="0.85">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe391"/>
+      <stop offset="1" stop-color="#eea223"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ece4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#glow)"/>
+
+  <!-- Bodenschatten -->
+  <ellipse cx="500" cy="846" rx="290" ry="30" fill="#1d0a52" opacity="0.38"/>
+
+  <!-- Aufgabenkarte -->
+  <rect x="246" y="222" width="480" height="600" rx="64" fill="#1d0a52" opacity="0.25" transform="translate(0 14)"/>
+  <rect x="246" y="222" width="480" height="600" rx="64" fill="url(#paper)"/>
+  <rect x="396" y="190" width="180" height="76" rx="38" fill="#ffffff"/>
+  <rect x="426" y="214" width="120" height="28" rx="14" fill="#cbbcf5"/>
+  <circle cx="340" cy="388" r="40" fill="#7b5ae6"/><path d="M320 388 L334 403 L362 373" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414 388 H600" stroke="#cbbcf5" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="340" cy="524" r="40" fill="#7b5ae6"/><path d="M320 524 L334 539 L362 509" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414 524 H600" stroke="#cbbcf5" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="340" cy="660" r="32" fill="none" stroke="#c7b6f6" stroke-width="16"/>
+  <path d="M414 660 H560" stroke="#cbbcf5" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="712" cy="720" r="116" fill="#a96a0b" opacity="0.28"/>
+  <circle cx="712" cy="712" r="116" fill="url(#gold)"/>
+  <circle cx="712" cy="712" r="96" fill="none" stroke="#fff4c9" stroke-width="8" opacity="0.75"/>
+  <g stroke="#a3640a" stroke-width="17" stroke-linecap="round" fill="none">
+    <path d="M744 674 A46 46 0 1 0 744 750"/>
+    <path d="M668 698 L728 698"/>
+    <path d="M668 726 L721 726"/>
+  </g>
+</svg>

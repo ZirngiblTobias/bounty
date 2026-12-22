@@ -1,0 +1,10 @@
+*
+!package.json
+!server.js
+!index.html
+!styles.css
+!app.js
+!theme.js
+!sw.js
+!manifest.webmanifest
+!assets/
