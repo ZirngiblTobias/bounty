@@ -4,7 +4,7 @@ Das App-Icon (`docs/icon.svg`, `assets/`) ist eine eigene Gestaltung für dieses
 
 ## Lucide Icons
 
-Einige Symbole in `app.js` und `index.html` stammen aus [Lucide](https://lucide.dev) oder sind davon abgeleitet. Sie stehen unter der ISC-Lizenz:
+Einige Symbole in `app.js` und `index.html` stammen aus [Lucide](https://lucide.dev) oder sind davon abgeleitet. Sie stehen unter der ISC-Lizenz. Mehrere gehen auf das Vorgängerprojekt [Feather](https://feathericons.com) zurück, darunter Aktivität, Buch, Kamera, Koffer, Zahnrad und Zielscheibe. Für sie gilt die MIT-Lizenz von Cole Bemis, die am Ende des Textes steht:
 
 ```text
 ISC License
